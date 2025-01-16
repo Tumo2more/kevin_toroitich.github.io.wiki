@@ -1,0 +1,3 @@
+Welcome to the kevin_toroitich.github.io wiki!
+what do you know about Baringo?
+please let me get your insight...
